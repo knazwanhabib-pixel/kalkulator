@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:background="#FFFBF0">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="KALKULATOR"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:textColor="#8A682B"
+        android:gravity="center"
+        android:padding="20dp"/>
+
+    <EditText
+        android:id="@+id/angka1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Masukkan angka pertama"
+        android:inputType="numberDecimal|numberSigned"
+        android:padding="15dp"
+        android:textColor="#654B20"
+        android:textColorHint="#A58A5B"
+        android:backgroundTint="#E8BC52"/>
+
+    <EditText
+        android:id="@+id/angka2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Masukkan angka kedua"
+        android:inputType="numberDecimal|numberSigned"
+        android:padding="15dp"
+        android:layout_marginTop="12dp"
+        android:textColor="#654B20"
+        android:textColorHint="#A58A5B"
+        android:backgroundTint="#E8BC52"/>
+
+    <TextView
+        android:id="@+id/hasil"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Hasil: "
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="#8A682B"
+        android:gravity="center"
+        android:padding="25dp"/>
+
+    <Button
+        android:id="@+id/tambah"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Penjumlahan (+)"
+        android:backgroundTint="#FFD464"
+        android:textColor="#654B20"/>
+
+    <Button
+        android:id="@+id/kurang"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Pengurangan (-)"
+        android:backgroundTint="#FFD464"
+        android:textColor="#654B20"/>
+
+    <Button
+        android:id="@+id/kali"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Perkalian (×)"
+        android:backgroundTint="#FFD464"
+        android:textColor="#654B20"/>
+
+    <Button
+        android:id="@+id/bagi"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Pembagian (÷)"
+        android:backgroundTint="#FFD464"
+        android:textColor="#654B20"/>
+
+    <Button
+        android:id="@+id/reset"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Reset"
+        android:backgroundTint="#FFD464"
+        android:textColor="#654B20"/>
+
+</LinearLayout>
